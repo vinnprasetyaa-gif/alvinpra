@@ -1,0 +1,8 @@
+{
+  "name": "SignVision EV — Sistem Pengenalan Rambu Kendaraan",
+  "description": "Dashboard interaktif pengolahan citra HOG, SVM, dan Confusion Matrix untuk sistem pengenalan rambu lalu lintas pada elektronika kendaraan (Matematika 3 D4 Teknik Elektronika).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
